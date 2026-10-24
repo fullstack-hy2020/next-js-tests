@@ -4,7 +4,7 @@ There are several things you should do to set up the tests for your project.
 
 ### Changes in your submission repository
 
-Copy the directories _tests_ and _.github_ from this repository to the root of your submission repository.
+Copy the directories _tests_ and _.github_ and the file _playwright.config.ts_ from this repository to the root of your submission repository.
 
 Replace the file _drizzle.config.ts_ in your repository with the one you find in this directory.
 
@@ -51,6 +51,8 @@ NEXTAUTH_URL=http://localhost:3000
 ### Running tests
 
 You can run tests locally with _npm run test:e2e_
+
+The Playwright config starts the app with _npm run dev_ if it is not already running. Tests share the same database, so they are run sequentially.
 
 ### Assumptions that tests make
 
